@@ -11,7 +11,7 @@ public class WebConfig implements WebMvcConfigurer {
 
     @Override
     public void addCorsMappings(CorsRegistry registry) {
-        registry.addMapping("/api/**")  // This allows all endpoints under /api/
+        registry.addMapping("/api/auth/**")  // This allows all endpoints under /api/
             .allowedOrigins("http://localhost:3000") // URL of your Next.js app
             .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
             .allowedHeaders("*")
